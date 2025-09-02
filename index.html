@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List Kuliah</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>📅 Jadwal Kuliah</h1>
+    </header>
+
+    <!-- Halaman Home -->
+    <main id="home">
+      <div class="week-grid">
+        <div class="day-box" id="day-Monday">
+          <h2>Monday</h2>
+          <div class="course-list"></div>
+        </div>
+        <div class="day-box" id="day-Tuesday">
+          <h2>Tuesday</h2>
+          <div class="course-list"></div>
+        </div>
+        <div class="day-box" id="day-Wednesday">
+          <h2>Wednesday</h2>
+          <div class="course-list"></div>
+        </div>
+        <div class="day-box" id="day-Thursday">
+          <h2>Thursday</h2>
+          <div class="course-list"></div>
+        </div>
+        <div class="day-box" id="day-Friday">
+          <h2>Friday</h2>
+          <div class="course-list"></div>
+        </div>
+        <div class="day-box" id="day-Saturday">
+          <h2>Saturday</h2>
+          <div class="course-list"></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Halaman Detail Jadwal -->
+    <section id="detail" class="hidden">
+      <button class="back-btn" onclick="goHome()">← Kembali</button>
+      <h2 id="courseTitle"></h2>
+      <ul id="todoList"></ul>
+      <button class="add-btn" onclick="showAddForm()">+ Tambah Tugas</button>
+    </section>
+
+    <!-- Form Tambah/Edit Tugas -->
+    <section id="formSection" class="hidden">
+      <h2 id="formTitle">Tambah Tugas</h2>
+      <form id="taskForm">
+        <label>Nama Tugas:</label>
+        <input type="text" id="taskName" required />
+
+        <label>Deadline:</label>
+        <input type="date" id="taskDeadline" required />
+
+        <label>Status:</label>
+        <select id="taskStatus">
+          <option value="Belum">Belum</option>
+          <option value="Proses">Proses</option>
+          <option value="Selesai">Selesai</option>
+        </select>
+
+        <div class="form-actions">
+          <button type="submit">Simpan</button>
+          <button type="button" onclick="cancelForm()">Batal</button>
+        </div>
+      </form>
+    </section>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
